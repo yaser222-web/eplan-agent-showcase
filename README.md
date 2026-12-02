@@ -71,6 +71,11 @@ needs real powers*, not as a design proposal. Measuring circuits (instrument typ
 transformers without a rating are not turned into kW loads. Selectivity is presented as a *preliminary screening*
 against the standard tripping bands. Internal thresholds are labelled as such and never attributed to a standard.
 
+Text the agent cannot read is reported, not hidden: if something next to a breaker looks like a rating but matches no
+reading rule, the report says *rating written, format not recognised* instead of *rating missing*, and the style-learning
+report lists the file, page, tag and the text itself — so a new way of writing a rating is fixed with evidence, never
+guessed.
+
 ## From the drawing to the shop floor
 
 Panel builders rarely lose time in design; they lose it between the drawing and the bench. Three checks
@@ -85,7 +90,7 @@ address that:
 - **Specification checklist** — requirements as a short Excel checklist, each checked only against values
   written on the drawing.
 
-Tested on 18 real drawings and a set of EPLAN-style test drawings (simple to multi-sheet) in two languages:
+Tested on 19 real drawings and a set of EPLAN-style test drawings (simple to multi-sheet) in two languages:
 existing outputs unchanged unless a change was intended, repeated runs identical, deliberate changes to an approved
 schedule found exactly.
 
